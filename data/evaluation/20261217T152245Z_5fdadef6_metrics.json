@@ -1,0 +1,83 @@
+{
+  "input_csv": "/home/dhanush/odometry_research/data/raw/20261217T152245Z_5fdadef6.csv",
+  "samples": 752,
+  "duration_seconds": 15.019999999999998,
+  "rpe_horizon_seconds": 1.0,
+  "trajectory_alignment": "SE(2) initial-pose alignment; world-frame errors are reported separately",
+  "methods": {
+    "encoder": {
+      "samples": 752,
+      "initial_position_error_m": 4.225273542909335e-12,
+      "ate_rmse_m": 0.2605337093387988,
+      "world_frame_position_rmse_m": 0.26053370933644004,
+      "aligned_position_error_mean_m": 0.1454472695482839,
+      "aligned_position_error_max_m": 0.5328406353021462,
+      "orientation_rmse_rad": 8.569854140476398e-11,
+      "orientation_rmse_deg": 4.9101647329201135e-09,
+      "world_frame_orientation_rmse_rad": 8.569854144282955e-11,
+      "rpe_translation_rmse_1s_m": 0.09313833438029864,
+      "rpe_rotation_rmse_1s_rad": 7.551643856862099e-11,
+      "rpe_pairs_1s": 704
+    },
+    "fused": {
+      "samples": 752,
+      "initial_position_error_m": 4.225273542891577e-12,
+      "ate_rmse_m": 0.26057941952075825,
+      "world_frame_position_rmse_m": 0.26057794817691715,
+      "aligned_position_error_mean_m": 0.14545518811235747,
+      "aligned_position_error_max_m": 0.5328442231546954,
+      "orientation_rmse_rad": 0.0007805690109966597,
+      "orientation_rmse_deg": 0.044723309948809346,
+      "world_frame_orientation_rmse_rad": 0.0005878211633463532,
+      "rpe_translation_rmse_1s_m": 0.09320623364952274,
+      "rpe_rotation_rmse_1s_rad": 0.0002068389317991839,
+      "rpe_pairs_1s": 704
+    },
+    "digital_twin": {
+      "samples": 752,
+      "initial_position_error_m": 4.225273542882189e-12,
+      "ate_rmse_m": 0.2605037711567422,
+      "world_frame_position_rmse_m": 0.2605022637703605,
+      "aligned_position_error_mean_m": 0.14542648680760858,
+      "aligned_position_error_max_m": 0.5328445263418444,
+      "orientation_rmse_rad": 0.0007921018033416917,
+      "orientation_rmse_deg": 0.04538409027618046,
+      "world_frame_orientation_rmse_rad": 0.0005790746898059876,
+      "rpe_translation_rmse_1s_m": 0.09312101193271624,
+      "rpe_rotation_rmse_1s_rad": 0.00020474505090556472,
+      "rpe_pairs_1s": 704
+    }
+  },
+  "slip_labels": {
+    "left": {
+      "definition": "(tread speed - ground speed) / max(abs(tread) + abs(ground), slip floor); bounded to [-1, 1]",
+      "min_abs_wheel_rate_radps": 0.2,
+      "valid_samples": 289,
+      "mean_signed_slip_ratio": 0.08113924426900336,
+      "mean_abs_slip_ratio": 0.21339974649885154,
+      "peak_abs_slip_ratio": 0.90941438595315
+    },
+    "right": {
+      "definition": "(tread speed - ground speed) / max(abs(tread) + abs(ground), slip floor); bounded to [-1, 1]",
+      "min_abs_wheel_rate_radps": 0.2,
+      "valid_samples": 289,
+      "mean_signed_slip_ratio": 0.08113924426003712,
+      "mean_abs_slip_ratio": 0.21339974649569687,
+      "peak_abs_slip_ratio": 0.9094143859516707
+    }
+  },
+  "slip_labels_tread_normalized": {
+    "left": {
+      "definition": "(tread speed - ground speed) / max(abs(tread), slip floor)",
+      "valid_samples": 289,
+      "mean_abs_slip_ratio": 0.6112816164074506,
+      "peak_abs_slip_ratio": 12.636312485393626
+    },
+    "right": {
+      "definition": "(tread speed - ground speed) / max(abs(tread), slip floor)",
+      "valid_samples": 289,
+      "mean_abs_slip_ratio": 0.611281616364467,
+      "peak_abs_slip_ratio": 12.636312485166693
+    }
+  }
+}

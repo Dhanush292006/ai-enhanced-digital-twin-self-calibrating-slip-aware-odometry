@@ -1,0 +1,14 @@
+{
+  "experiment_id": "20261217T152245Z_5fdadef6",
+  "source_csv": "/home/dhanush/odometry_research/data/raw/20261217T152245Z_5fdadef6.csv",
+  "source_sha256": "4f54f8238182a3d71b977bd6ae73041a1fec8a166b2011330ccc9cf06d89acaf",
+  "processed_csv": "/home/dhanush/odometry_research/data/processed/20261217T152245Z_5fdadef6.csv",
+  "rows": 752,
+  "label_valid_rows": {
+    "left": 751,
+    "right": 751
+  },
+  "label_formula": "(wheel tread speed - wheel-center ground speed) / max(abs(tread speed) + abs(ground speed), slip floor)",
+  "slip_floor_mps": 0.03,
+  "ground_truth_role": "offline label generation only; no ground-truth columns are input features"
+}

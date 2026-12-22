@@ -1,0 +1,39 @@
+{
+  "experiment_id": "20261217T153057Z_81901748",
+  "name": "normal_friction_straight",
+  "ground_condition": "normal_mu_10",
+  "started_utc": "2026-12-17T15:30:57.683119+00:00",
+  "finished_utc": "2026-12-17T15:31:13.313941+00:00",
+  "duration_seconds": 15.0,
+  "samples": 751,
+  "csv": "20261217T153057Z_81901748.csv",
+  "ground_truth_source": "/ground_truth/tf (evaluation only)",
+  "topics": [
+    "/joint_states",
+    "/imu/data",
+    "/cmd_vel",
+    "/camera/image",
+    "/odom/encoder",
+    "/odom/fused",
+    "/odom/digital_twin",
+    "/twin/prediction_residual"
+  ],
+  "synchronization": {
+    "method": "nearest timestamp",
+    "tolerance_seconds": 0.05,
+    "command": "zero-order hold",
+    "command_hold_seconds": 0.5
+  },
+  "slip_labels": {
+    "left_slip_ratio_symmetric/right_slip_ratio_symmetric": "(tread speed - ground speed) / max(abs(tread speed), abs(ground speed), slip floor); bounded to [-1, 1]",
+    "left_slip_ratio/right_slip_ratio": "legacy tread-normalized label: (tread speed - ground speed) / max(abs(tread speed), slip floor)"
+  },
+  "parameters": {
+    "left_wheel_radius_m": 0.05,
+    "right_wheel_radius_m": 0.05,
+    "wheel_separation_m": 0.3,
+    "slip_floor_mps": 0.03
+  },
+  "quality_status": "verified_fresh_start_normal_straight",
+  "quality_note": "Fresh normal-friction straight run; paired with the low-friction run under the same five-second command."
+}

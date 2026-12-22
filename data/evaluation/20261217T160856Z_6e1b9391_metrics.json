@@ -1,0 +1,97 @@
+{
+  "input_csv": "/home/dhanush/odometry_research/data/raw/20261217T160856Z_6e1b9391.csv",
+  "samples": 3001,
+  "duration_seconds": 60.0,
+  "rpe_horizon_seconds": 1.0,
+  "trajectory_alignment": "SE(2) initial-pose alignment; world-frame errors are reported separately",
+  "methods": {
+    "encoder": {
+      "samples": 3001,
+      "initial_position_error_m": 0.5110193123133515,
+      "ate_rmse_m": 0.2587912162333781,
+      "world_frame_position_rmse_m": 0.6522961826987587,
+      "aligned_position_error_mean_m": 0.19435313280977284,
+      "aligned_position_error_max_m": 0.36185118192385046,
+      "orientation_rmse_rad": 0.5584909651659656,
+      "orientation_rmse_deg": 31.99917520019771,
+      "world_frame_orientation_rmse_rad": 1.6100850470736265,
+      "rpe_translation_rmse_1s_m": 0.0011660057244324,
+      "rpe_rotation_rmse_1s_rad": 0.031703836924497124,
+      "rpe_pairs_1s": 2953
+    },
+    "fused": {
+      "samples": 3001,
+      "initial_position_error_m": 0.056827732533279954,
+      "ate_rmse_m": 0.15231852068979226,
+      "world_frame_position_rmse_m": 0.1955681608519793,
+      "aligned_position_error_mean_m": 0.1140964397139845,
+      "aligned_position_error_max_m": 0.21561982207969763,
+      "orientation_rmse_rad": 0.34128369465251696,
+      "orientation_rmse_deg": 19.554115320220724,
+      "world_frame_orientation_rmse_rad": 0.4537585352214127,
+      "rpe_translation_rmse_1s_m": 0.0022440144159668446,
+      "rpe_rotation_rmse_1s_rad": 0.01944235576705271,
+      "rpe_pairs_1s": 2953
+    },
+    "ekf": {
+      "samples": 3001,
+      "initial_position_error_m": 0.3951200549752348,
+      "ate_rmse_m": 0.22947360425718674,
+      "world_frame_position_rmse_m": 0.5504612975072904,
+      "aligned_position_error_mean_m": 0.17142027054263484,
+      "aligned_position_error_max_m": 0.32023670394685355,
+      "orientation_rmse_rad": 0.543166581080709,
+      "orientation_rmse_deg": 31.121152668475055,
+      "world_frame_orientation_rmse_rad": 1.6216520782905683,
+      "rpe_translation_rmse_1s_m": 0.0013723691080142026,
+      "rpe_rotation_rmse_1s_rad": 0.028631239835318897,
+      "rpe_pairs_1s": 2953
+    },
+    "digital_twin": {
+      "samples": 2989,
+      "initial_position_error_m": 0.019792140152630547,
+      "ate_rmse_m": 0.14702462794029333,
+      "world_frame_position_rmse_m": 0.1616281564859788,
+      "aligned_position_error_mean_m": 0.1103426239087574,
+      "aligned_position_error_max_m": 0.20793187345498204,
+      "orientation_rmse_rad": 0.3303946064809025,
+      "orientation_rmse_deg": 18.93021652524139,
+      "world_frame_orientation_rmse_rad": 0.3761163446046129,
+      "rpe_translation_rmse_1s_m": 0.002328817651869087,
+      "rpe_rotation_rmse_1s_rad": 0.01882767622557512,
+      "rpe_pairs_1s": 2941
+    }
+  },
+  "slip_labels": {
+    "left": {
+      "definition": "(tread speed - ground speed) / max(abs(tread) + abs(ground), slip floor); bounded to [-1, 1]",
+      "min_abs_wheel_rate_radps": 0.2,
+      "valid_samples": 513,
+      "mean_signed_slip_ratio": 0.03000698189768636,
+      "mean_abs_slip_ratio": 0.03000698189768636,
+      "peak_abs_slip_ratio": 0.2950968732515387
+    },
+    "right": {
+      "definition": "(tread speed - ground speed) / max(abs(tread) + abs(ground), slip floor); bounded to [-1, 1]",
+      "min_abs_wheel_rate_radps": 0.2,
+      "valid_samples": 536,
+      "mean_signed_slip_ratio": -0.014905820047683404,
+      "mean_abs_slip_ratio": 0.017108275373954256,
+      "peak_abs_slip_ratio": 0.15181236557239322
+    }
+  },
+  "slip_labels_tread_normalized": {
+    "left": {
+      "definition": "(tread speed - ground speed) / max(abs(tread), slip floor)",
+      "valid_samples": 513,
+      "mean_abs_slip_ratio": 0.05714822074409864,
+      "peak_abs_slip_ratio": 0.29968360758500434
+    },
+    "right": {
+      "definition": "(tread speed - ground speed) / max(abs(tread), slip floor)",
+      "valid_samples": 536,
+      "mean_abs_slip_ratio": 0.03423657711953228,
+      "peak_abs_slip_ratio": 0.158119866251613
+    }
+  }
+}

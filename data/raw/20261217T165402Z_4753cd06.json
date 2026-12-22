@@ -1,0 +1,47 @@
+{
+  "experiment_id": "20261217T165402Z_4753cd06",
+  "name": "stage6_rgbd_visual_circle_nearest_depth",
+  "ground_condition": "normal_mu_10",
+  "started_utc": "2026-12-17T16:54:02.402340+00:00",
+  "finished_utc": "2026-12-17T16:55:02.864625+00:00",
+  "duration_seconds": 60.0,
+  "samples": 2994,
+  "csv": "20261217T165402Z_4753cd06.csv",
+  "ground_truth_source": "/ground_truth/tf (evaluation only)",
+  "topics": [
+    "/joint_states",
+    "/imu/data",
+    "/cmd_vel",
+    "/camera/image",
+    "/camera/depth_image",
+    "/odom/encoder",
+    "/odom/fused",
+    "/odom/ekf",
+    "/odom/visual",
+    "/odom/digital_twin",
+    "/twin/prediction_residual",
+    "/ekf/innovation",
+    "/calibration/confidence",
+    "/calibration/decision",
+    "/calibration/status",
+    "/visual/status",
+    "/visual/relative_motion"
+  ],
+  "synchronization": {
+    "method": "nearest timestamp",
+    "tolerance_seconds": 0.05,
+    "command": "zero-order hold",
+    "command_hold_seconds": 0.5
+  },
+  "slip_labels": {
+    "left_slip_ratio_bounded/right_slip_ratio_bounded": "(tread speed - ground speed) / max(abs(tread speed) + abs(ground speed), slip floor); bounded to [-1, 1]",
+    "left_slip_ratio_max_normalized/right_slip_ratio_max_normalized": "(tread speed - ground speed) / max(abs(tread speed), abs(ground speed), slip floor); may exceed 1 when speed directions oppose",
+    "left_slip_ratio/right_slip_ratio": "legacy tread-normalized label: (tread speed - ground speed) / max(abs(tread speed), slip floor)"
+  },
+  "parameters": {
+    "left_wheel_radius_m": 0.05,
+    "right_wheel_radius_m": 0.05,
+    "wheel_separation_m": 0.3,
+    "slip_floor_mps": 0.03
+  }
+}

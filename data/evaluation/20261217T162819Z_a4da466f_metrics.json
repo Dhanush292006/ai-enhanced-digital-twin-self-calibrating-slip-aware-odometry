@@ -1,0 +1,97 @@
+{
+  "input_csv": "/home/dhanush/odometry_research/data/raw/20261217T162819Z_a4da466f.csv",
+  "samples": 3000,
+  "duration_seconds": 60.0,
+  "rpe_horizon_seconds": 1.0,
+  "trajectory_alignment": "SE(2) initial-pose alignment; world-frame errors are reported separately",
+  "methods": {
+    "encoder": {
+      "samples": 2987,
+      "initial_position_error_m": 4.225273537247022e-12,
+      "ate_rmse_m": 0.10340988498665409,
+      "world_frame_position_rmse_m": 0.10340988498419557,
+      "aligned_position_error_mean_m": 0.06936028751905181,
+      "aligned_position_error_max_m": 0.15859263528495154,
+      "orientation_rmse_rad": 0.25628482027764365,
+      "orientation_rmse_deg": 14.6840385551778,
+      "world_frame_orientation_rmse_rad": 0.25628482027764365,
+      "rpe_translation_rmse_1s_m": 0.0010694507195295971,
+      "rpe_rotation_rmse_1s_rad": 0.022108017807987775,
+      "rpe_pairs_1s": 2939
+    },
+    "fused": {
+      "samples": 2987,
+      "initial_position_error_m": 4.225273537247029e-12,
+      "ate_rmse_m": 0.05597311634391414,
+      "world_frame_position_rmse_m": 0.05590278544116975,
+      "aligned_position_error_mean_m": 0.037757353152005284,
+      "aligned_position_error_max_m": 0.08594454441365665,
+      "orientation_rmse_rad": 0.15697831354986982,
+      "orientation_rmse_deg": 8.994194841488845,
+      "world_frame_orientation_rmse_rad": 0.15731212260748292,
+      "rpe_translation_rmse_1s_m": 0.0017276923277763437,
+      "rpe_rotation_rmse_1s_rad": 0.013574902670366285,
+      "rpe_pairs_1s": 2939
+    },
+    "ekf": {
+      "samples": 2998,
+      "initial_position_error_m": 4.2252735378066524e-12,
+      "ate_rmse_m": 0.06461915353377588,
+      "world_frame_position_rmse_m": 0.06473756668503601,
+      "aligned_position_error_mean_m": 0.04337385250940616,
+      "aligned_position_error_max_m": 0.09935468592693733,
+      "orientation_rmse_rad": 0.1796034492823001,
+      "orientation_rmse_deg": 10.29051962986773,
+      "world_frame_orientation_rmse_rad": 0.17884017327638538,
+      "rpe_translation_rmse_1s_m": 0.0015503745288276169,
+      "rpe_rotation_rmse_1s_rad": 0.015200281461059926,
+      "rpe_pairs_1s": 2950
+    },
+    "digital_twin": {
+      "samples": 2987,
+      "initial_position_error_m": 4.225273537247028e-12,
+      "ate_rmse_m": 0.05360950153871034,
+      "world_frame_position_rmse_m": 0.05353769777728254,
+      "aligned_position_error_mean_m": 0.03618785526423194,
+      "aligned_position_error_max_m": 0.08232117141519854,
+      "orientation_rmse_rad": 0.15163139332232708,
+      "orientation_rmse_deg": 8.687838879057516,
+      "world_frame_orientation_rmse_rad": 0.15194917086910334,
+      "rpe_translation_rmse_1s_m": 0.0017768747221882071,
+      "rpe_rotation_rmse_1s_rad": 0.013122730658799967,
+      "rpe_pairs_1s": 2939
+    }
+  },
+  "slip_labels": {
+    "left": {
+      "definition": "(tread speed - ground speed) / max(abs(tread) + abs(ground), slip floor); bounded to [-1, 1]",
+      "min_abs_wheel_rate_radps": 0.2,
+      "valid_samples": 551,
+      "mean_signed_slip_ratio": 0.014902268059859737,
+      "mean_abs_slip_ratio": 0.01874585614873588,
+      "peak_abs_slip_ratio": 0.2804438180014001
+    },
+    "right": {
+      "definition": "(tread speed - ground speed) / max(abs(tread) + abs(ground), slip floor); bounded to [-1, 1]",
+      "min_abs_wheel_rate_radps": 0.2,
+      "valid_samples": 573,
+      "mean_signed_slip_ratio": -0.008143390195050669,
+      "mean_abs_slip_ratio": 0.013415758336067398,
+      "peak_abs_slip_ratio": 0.15301301198281092
+    }
+  },
+  "slip_labels_tread_normalized": {
+    "left": {
+      "definition": "(tread speed - ground speed) / max(abs(tread), slip floor)",
+      "valid_samples": 551,
+      "mean_abs_slip_ratio": 0.03487889860064062,
+      "peak_abs_slip_ratio": 0.31995245781801185
+    },
+    "right": {
+      "definition": "(tread speed - ground speed) / max(abs(tread), slip floor)",
+      "valid_samples": 573,
+      "mean_abs_slip_ratio": 0.026286436428261617,
+      "peak_abs_slip_ratio": 0.31995245782398996
+    }
+  }
+}

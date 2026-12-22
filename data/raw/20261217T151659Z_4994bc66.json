@@ -1,0 +1,34 @@
+{
+  "experiment_id": "20261217T151659Z_4994bc66",
+  "name": "stage3_low_friction_slip",
+  "ground_condition": "low_mu_0.02",
+  "started_utc": "2026-12-17T15:16:59.014430+00:00",
+  "finished_utc": "2026-12-17T15:17:24.138541+00:00",
+  "duration_seconds": 25.0,
+  "samples": 1251,
+  "csv": "20261217T151659Z_4994bc66.csv",
+  "ground_truth_source": "/ground_truth/tf (evaluation only)",
+  "topics": [
+    "/joint_states",
+    "/imu/data",
+    "/cmd_vel",
+    "/camera/image",
+    "/odom/encoder",
+    "/odom/fused",
+    "/odom/digital_twin",
+    "/twin/prediction_residual"
+  ],
+  "synchronization": {
+    "method": "nearest timestamp",
+    "tolerance_seconds": 0.05
+  },
+  "slip_label": "wheel tread speed minus ground speed at wheel center, normalized by max(abs(tread speed), slip floor)",
+  "parameters": {
+    "left_wheel_radius_m": 0.05,
+    "right_wheel_radius_m": 0.05,
+    "wheel_separation_m": 0.3,
+    "slip_floor_mps": 0.03
+  },
+  "quality_status": "verified_motion_segment_initial_offset",
+  "quality_note": "Motion was recorded after earlier simulation movement. Use segment-relative metrics; the initial estimator/ground-truth pose offset was about 0.502 m."
+}

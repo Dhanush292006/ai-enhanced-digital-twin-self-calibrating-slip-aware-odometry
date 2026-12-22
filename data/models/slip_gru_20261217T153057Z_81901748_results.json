@@ -1,0 +1,103 @@
+{
+  "device": "cpu",
+  "seed": 17,
+  "epochs_requested": 8,
+  "best_epoch": 1,
+  "best_validation_mse_scaled": 7.4500603675842285,
+  "sequence_length": 50,
+  "split_unit": "complete experiment ID; no windows cross experiment boundaries",
+  "splits": {
+    "train": {
+      "experiment_id": "20261217T153057Z_81901748",
+      "ground_condition": "normal_mu_10",
+      "raw_rows": 751,
+      "sequences": 702
+    },
+    "validation": {
+      "experiment_id": "20261217T152245Z_5fdadef6",
+      "ground_condition": "low_mu_0.02",
+      "raw_rows": 752,
+      "sequences": 703
+    },
+    "test": {
+      "experiment_id": "20261217T154230Z_4c171c0f",
+      "ground_condition": "normal_mu_10",
+      "raw_rows": 1251,
+      "sequences": 1202
+    }
+  },
+  "targets": {
+    "left_slip_ratio_symmetric": {
+      "mae": 0.20541317760944366,
+      "rmse": 0.29331517219543457,
+      "classification_at_slip_threshold": {
+        "threshold_abs_slip": 0.2,
+        "positive_support": 73,
+        "negative_support": 1129,
+        "precision": 0.18387909319899245,
+        "recall": 1.0,
+        "f1": 0.31063829787234043,
+        "tp": 73,
+        "fp": 324,
+        "fn": 0
+      }
+    },
+    "right_slip_ratio_symmetric": {
+      "mae": 0.12906377017498016,
+      "rmse": 0.1836322695016861,
+      "classification_at_slip_threshold": {
+        "threshold_abs_slip": 0.2,
+        "positive_support": 103,
+        "negative_support": 1099,
+        "precision": 0.08635097493036212,
+        "recall": 0.30097087378640774,
+        "f1": 0.13419913419913418,
+        "tp": 31,
+        "fp": 328,
+        "fn": 72
+      }
+    },
+    "left_motion_residual_mps": {
+      "mae": 0.007017855998128653,
+      "rmse": 0.011108091101050377
+    },
+    "right_motion_residual_mps": {
+      "mae": 0.008534000255167484,
+      "rmse": 0.011796478182077408
+    }
+  },
+  "zero_slip_baseline": {
+    "left_slip_ratio_symmetric": {
+      "mae": 0.05141868069767952,
+      "rmse": 0.1042996346950531,
+      "classification_at_slip_threshold": {
+        "threshold_abs_slip": 0.2,
+        "positive_support": 73,
+        "negative_support": 1129,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 73
+      }
+    },
+    "right_slip_ratio_symmetric": {
+      "mae": 0.06112859398126602,
+      "rmse": 0.12429603934288025,
+      "classification_at_slip_threshold": {
+        "threshold_abs_slip": 0.2,
+        "positive_support": 103,
+        "negative_support": 1099,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 103
+      }
+    }
+  },
+  "checkpoint": "/home/dhanush/odometry_research/data/models/slip_gru_20261217T153057Z_81901748.pt",
+  "limitations": "Single run per split; test condition differs, but this is an initial pipeline check, not a generalization claim."
+}

@@ -1,0 +1,79 @@
+{
+  "terrain_style": "procedural_rocky_tirumala_ghat_inspired",
+  "inspiration": [
+    "Tirupati / Tirumala hill-road character"
+  ],
+  "world_size_m": 120.0,
+  "grid_samples": 481,
+  "horizontal_resolution_m": 0.25,
+  "height_range_m": 32.0,
+  "terrain_min_elevation_m": -0.7078359075872105,
+  "terrain_max_elevation_m": 22.672154237505005,
+  "height_max_m": 22.672154237505005,
+  "terrain_relief_m": 23.379990145092215,
+  "tile_count": 25,
+  "tile_size_m": 24.0,
+  "collision_matches_visible_terrain_mesh": true,
+  "spawn_plateau_elevation_m": 4.440892098500626e-16,
+  "spawn_plateau_range_m": [
+    4.440892098500626e-16,
+    4.440892098500626e-16
+  ],
+  "overall_slope_percentiles_deg_50_90_95_99_max": [
+    36.43894189595668,
+    57.58358993155944,
+    60.88131639503828,
+    65.63145734936637,
+    71.76934781415552
+  ],
+  "route_slope_percentiles_deg_50_90_95_99_max": [
+    13.035746857912647,
+    17.312302905984318,
+    18.942702622394755,
+    21.204172950996377,
+    22.67999308020463
+  ],
+  "surface_friction": {
+    "brown_soil": {
+      "mu": 0.62,
+      "mu2": 0.5
+    },
+    "dry_grass": {
+      "mu": 0.5,
+      "mu2": 0.42
+    },
+    "gravel": {
+      "mu": 0.48,
+      "mu2": 0.4
+    },
+    "loose_gravel": {
+      "mu": 0.34,
+      "mu2": 0.3
+    },
+    "limestone": {
+      "mu": 0.72,
+      "mu2": 0.62
+    },
+    "dark_rock": {
+      "mu": 0.85,
+      "mu2": 0.7
+    }
+  },
+  "embedded_rock_outcrop_count": 34,
+  "rocky_scree_clast_count": 88,
+  "sparse_alpine_vegetation": "procedural green and dry-grass material patches",
+  "route_regions": [
+    "smooth plateau",
+    "brown soil",
+    "gravel trail",
+    "loose gravel",
+    "rough scree traverse",
+    "rocky pass",
+    "downhill valley",
+    "physical speed breakers"
+  ],
+  "route_end_x_m": 58.0,
+  "speed_breaker_count": 5,
+  "generated_locally": true,
+  "source_dem": null
+}

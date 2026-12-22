@@ -1,0 +1,44 @@
+{
+  "input_csv": "/home/dhanush/odometry_research/data/raw/20261217T151255Z_72fdd42e.csv",
+  "samples": 601,
+  "duration_seconds": 12.0,
+  "rpe_horizon_seconds": 1.0,
+  "methods": {
+    "encoder": {
+      "samples": 600,
+      "initial_position_error_m": 4.225272711094311e-12,
+      "ate_rmse_m": 4.225272701175499e-12,
+      "position_error_mean_m": 4.225272701175499e-12,
+      "position_error_max_m": 4.225272711094311e-12,
+      "orientation_rmse_rad": 1.495738418009212e-19,
+      "orientation_rmse_deg": 8.569949860750237e-18,
+      "rpe_translation_rmse_1s_m": 1.7557945776394523e-21,
+      "rpe_rotation_rmse_1s_rad": 8.874202706514301e-21,
+      "rpe_pairs_1s": 552
+    },
+    "fused": {
+      "samples": 600,
+      "initial_position_error_m": 4.225272711094315e-12,
+      "ate_rmse_m": 4.225272701175628e-12,
+      "position_error_mean_m": 4.225272701175628e-12,
+      "position_error_max_m": 4.225272711094315e-12,
+      "orientation_rmse_rad": 0.0005608790273443419,
+      "orientation_rmse_deg": 0.032136001084233486,
+      "rpe_translation_rmse_1s_m": 1.7551161215191616e-21,
+      "rpe_rotation_rmse_1s_rad": 0.00018702118733347173,
+      "rpe_pairs_1s": 552
+    },
+    "digital_twin": {
+      "samples": 600,
+      "initial_position_error_m": 4.2252727110943146e-12,
+      "ate_rmse_m": 4.225272701174921e-12,
+      "position_error_mean_m": 4.225272701174921e-12,
+      "position_error_max_m": 4.2252727110943146e-12,
+      "orientation_rmse_rad": 0.0005887187400125389,
+      "orientation_rmse_deg": 0.033731099122978066,
+      "rpe_translation_rmse_1s_m": 1.755753602167337e-21,
+      "rpe_rotation_rmse_1s_rad": 0.00017685886427000832,
+      "rpe_pairs_1s": 552
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "experiment_id": "20261217T151255Z_72fdd42e",
+  "name": "stage3_low_friction_straight",
+  "ground_condition": "low_mu_0.02",
+  "started_utc": "2026-12-17T15:12:55.150532+00:00",
+  "finished_utc": "2026-12-17T15:13:07.649538+00:00",
+  "duration_seconds": 12.0,
+  "samples": 601,
+  "csv": "20261217T151255Z_72fdd42e.csv",
+  "ground_truth_source": "/ground_truth/tf (evaluation only)",
+  "topics": [
+    "/joint_states",
+    "/imu/data",
+    "/cmd_vel",
+    "/camera/image",
+    "/odom/encoder",
+    "/odom/fused",
+    "/odom/digital_twin",
+    "/twin/prediction_residual"
+  ],
+  "synchronization": {
+    "method": "nearest timestamp",
+    "tolerance_seconds": 0.05
+  },
+  "slip_label": "wheel tread speed minus ground speed at wheel center, normalized by max(abs(tread speed), slip floor)",
+  "parameters": {
+    "left_wheel_radius_m": 0.05,
+    "right_wheel_radius_m": 0.05,
+    "wheel_separation_m": 0.3,
+    "slip_floor_mps": 0.03
+  },
+  "quality_status": "stationary_recorder_check",
+  "quality_note": "No motion command reached the robot; wheel rates and ground-truth displacement were zero. Exclude from motion analysis."
+}

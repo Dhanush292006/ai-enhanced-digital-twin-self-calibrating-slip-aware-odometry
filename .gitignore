@@ -1,0 +1,20 @@
+# ROS 2 / colcon build output
+build/
+install/
+log/
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local editor and operating-system files
+.DS_Store
+Thumbs.db
+
+# Downloadable local package; source and generated world assets are committed directly
+complete_rover_simulation.zip
