@@ -42,4 +42,19 @@ ros2 launch research_bringup rainy_road.launch.py
 
 This world follows the same mapped curve on one uninterrupted 58 m asphalt mesh. Five overlapping collision zones keep wheel contact continuous while applying distinct wet-grip friction values, including a standing-water patch. The visible rain comes from Gazebo’s particle emitters. Gazebo opens close to the stationary rover at the road start; use **START AUTONOMOUS PATH** in the dashboard to drive.
 
+## Switch to the muddy mountain forest
+
+From the project root, generate the separate terrain, trail and forest assets once:
+
+```bash
+python3 scripts/generate_wet_mountain_forest.py
+cd ros2_ws
+colcon build --symlink-install --packages-up-to research_bringup
+source /opt/ros/jazzy/setup.bash
+source install/setup.bash
+ros2 launch research_bringup mountain_forest.launch.py
+```
+
+The forest launch keeps the world overview camera, starts the same research rover and dashboard, and applies friction on the actual trail collision mesh. The 120 m terrain has 360 pines, 110 collidable rocks, 210 small shrubs, three water patches, rain particles, fog, and a roughly 80 m winding trail path whose x coordinate ends at 58 m. Surface coefficients are dry gravel 0.75, wet gravel 0.40, mud 0.25, wet rock 0.20, and water 0.15. For regeneration details and the direct Gazebo command, see [docs/WET_MOUNTAIN_FOREST.md](docs/WET_MOUNTAIN_FOREST.md).
+
 For terrain generation and experiment instructions, see [USER_GUIDE.md](USER_GUIDE.md) and [EXPERIMENT_GUIDE.md](EXPERIMENT_GUIDE.md).

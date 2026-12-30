@@ -1,0 +1,34 @@
+{
+  "world_size_m": 120.0,
+  "terrain_samples": 481,
+  "terrain_resolution_m": 0.5,
+  "terrain_tiles": 25,
+  "terrain_collision_faces": 112864,
+  "road_collision_faces_by_surface": {
+    "dry_gravel": 420,
+    "wet_gravel": 1176,
+    "mud": 756,
+    "wet_rock": 720,
+    "puddle": 176,
+    "puddle_triangles": 176
+  },
+  "terrain_min_elevation_m": -0.7078359075872105,
+  "terrain_max_elevation_m": 22.672154237505005,
+  "terrain_relief_m": 23.379990145092215,
+  "route_length_m": 79.61495260149873,
+  "route_end_x_m": 58.0,
+  "road_half_width_m": 2.8,
+  "pine_tree_count": 360,
+  "collidable_rock_count": 110,
+  "collidable_shrub_count": 210,
+  "puddle_count": 3,
+  "friction_coefficients_mu": {
+    "dry_gravel": 0.75,
+    "wet_gravel": 0.4,
+    "mud": 0.25,
+    "wet_rock": 0.2,
+    "puddle": 0.15
+  },
+  "visible_and_collision_geometry_share_mesh": true,
+  "terrain_source": "locally generated deterministic mountain height field; no external DEM or photograph"
+}

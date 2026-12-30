@@ -16,6 +16,17 @@ def generate_launch_description():
     left_friction = LaunchConfiguration('left_friction')
     right_friction = LaunchConfiguration('right_friction')
     headless = LaunchConfiguration('headless')
+    start_camera = LaunchConfiguration('start_camera')
+    camera_x = LaunchConfiguration('camera_x')
+    camera_y = LaunchConfiguration('camera_y')
+    camera_z = LaunchConfiguration('camera_z')
+    camera_qx = LaunchConfiguration('camera_qx')
+    camera_qy = LaunchConfiguration('camera_qy')
+    camera_qz = LaunchConfiguration('camera_qz')
+    camera_qw = LaunchConfiguration('camera_qw')
+    spawn_x = LaunchConfiguration('spawn_x')
+    spawn_y = LaunchConfiguration('spawn_y')
+    spawn_z = LaunchConfiguration('spawn_z')
     dashboard_enabled = LaunchConfiguration('dashboard')
     dashboard_port = LaunchConfiguration('dashboard_port')
     speed_limit_kmh = LaunchConfiguration('speed_limit_kmh')
@@ -52,23 +63,24 @@ def generate_launch_description():
         condition=UnlessCondition(headless), output='screen',
         additional_env={'GZ_SIM_RESOURCE_PATH': gz_resource_path},
     )
-    camera_request = (
-        'name: "user_camera", view_controller: "orbit", '
-        'pose: {position: {x: -1, y: -1.5, z: 0.9}, '
-        'orientation: {x: -0.096, y: 0.182, z: 0.463, w: 0.862}}, '
-        'projection_type: "perspective"'
-    )
     camera_start_script = (
+        'if [[ "$1" != "true" ]]; then exit 0; fi; '
+        'camera_request="name: \\"user_camera\\", view_controller: \\"orbit\\", '
+        'pose: {position: {x: $2, y: $3, z: $4}, '
+        'orientation: {x: $5, y: $6, z: $7, w: $8}}, '
+        'projection_type: \\"perspective\\""; '
         'for attempt in $(seq 1 30); do '
         'if gz service -l 2>/dev/null | grep -q "^/gui/move_to/pose$"; then '
         'sleep 4; '
         'gz topic -t /gui/track -m gz.msgs.CameraTrack -p "track_mode: NONE"; '
         f"gz service -s /gui/move_to/pose --reqtype gz.msgs.GUICamera "
-        f"--reptype gz.msgs.Boolean --timeout 3000 --req '{camera_request}'; "
+        '--reptype gz.msgs.Boolean --timeout 3000 --req "$camera_request"; '
         'exit $?; fi; sleep 1; done; exit 0'
     )
     camera_start_view = ExecuteProcess(
-        cmd=['bash', '-lc', camera_start_script],
+        cmd=['bash', '-lc', camera_start_script, 'bash', start_camera,
+             camera_x, camera_y, camera_z,
+             camera_qx, camera_qy, camera_qz, camera_qw],
         condition=UnlessCondition(headless), output='screen',
     )
     rsp = Node(
@@ -78,7 +90,8 @@ def generate_launch_description():
     )
     create = Node(
         package='ros_gz_sim', executable='create', name='spawn_research_rover',
-        arguments=['-name', 'research_rover', '-topic', 'robot_description', '-x', '0', '-y', '0', '-z', '0'],
+        arguments=['-name', 'research_rover', '-topic', 'robot_description',
+                   '-x', spawn_x, '-y', spawn_y, '-z', spawn_z],
         output='screen',
     )
     bridge_config = PathJoinSubstitution([
@@ -156,10 +169,21 @@ def generate_launch_description():
         DeclareLaunchArgument('left_friction', default_value='10.0', description='Left wheel contact friction coefficient.'),
         DeclareLaunchArgument('right_friction', default_value='10.0', description='Right wheel contact friction coefficient.'),
         DeclareLaunchArgument('headless', default_value='false', description='Run Gazebo without its GUI when true.'),
+        DeclareLaunchArgument('start_camera', default_value='true', description='Move the GUI camera to the configured startup pose after startup. Set false to keep Gazebo default camera placement.'),
+        DeclareLaunchArgument('camera_x', default_value='-1.0', description='Startup GUI camera world x coordinate.'),
+        DeclareLaunchArgument('camera_y', default_value='-1.5', description='Startup GUI camera world y coordinate.'),
+        DeclareLaunchArgument('camera_z', default_value='0.9', description='Startup GUI camera world z coordinate.'),
+        DeclareLaunchArgument('camera_qx', default_value='-0.096', description='Startup GUI camera orientation quaternion x.'),
+        DeclareLaunchArgument('camera_qy', default_value='0.182', description='Startup GUI camera orientation quaternion y.'),
+        DeclareLaunchArgument('camera_qz', default_value='0.463', description='Startup GUI camera orientation quaternion z.'),
+        DeclareLaunchArgument('camera_qw', default_value='0.862', description='Startup GUI camera orientation quaternion w.'),
+        DeclareLaunchArgument('spawn_x', default_value='0.0', description='Rover spawn x coordinate in the selected Gazebo world.'),
+        DeclareLaunchArgument('spawn_y', default_value='0.0', description='Rover spawn y coordinate in the selected Gazebo world.'),
+        DeclareLaunchArgument('spawn_z', default_value='0.0', description='Rover spawn z coordinate above the selected Gazebo world.'),
         DeclareLaunchArgument('dashboard', default_value='true', description='Start the local live web dashboard.'),
         DeclareLaunchArgument('dashboard_port', default_value='8080', description='Local dashboard HTTP port.'),
         DeclareLaunchArgument('speed_limit_kmh', default_value='100', description='Posted route speed limit shown on the dashboard, capped at 100 km/h; the rover stays within its model speed.'),
-        DeclareLaunchArgument('world', default_value='mountain_terrain.sdf', description='World filename: mountain_terrain.sdf, rainy_road.sdf, smooth_terrain.sdf, terrain_comparison.sdf, research_lab.sdf, medium_friction.sdf, low_friction.sdf, or asymmetric_friction.sdf.'),
+        DeclareLaunchArgument('world', default_value='mountain_terrain.sdf', description='World filename: mountain_terrain.sdf, wet_mountain_forest.sdf, rainy_road.sdf, smooth_terrain.sdf, terrain_comparison.sdf, research_lab.sdf, medium_friction.sdf, low_friction.sdf, or asymmetric_friction.sdf.'),
         gz_headless,
         gz_gui,
         camera_start_view,

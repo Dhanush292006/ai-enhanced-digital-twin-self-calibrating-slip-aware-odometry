@@ -45,6 +45,20 @@ Drive slowly forward from the spawn pad to reach the slopes. The dashboard speed
 
 For the rainy road, stop the current launch with **Ctrl+C** and relaunch with `world:=rainy_road.sdf`. The route has five wet-pavement friction zones and a low-grip standing-water stretch. The dashboard selects the rainy-road route preview and lowers the autonomous speed target on wet pavement. Rain particles are visual and sensor scatter; wheel traction changes come from the road collision surfaces.
 
+For the muddy mountain forest, generate and build its assets, then launch the dedicated entry point:
+
+~~~
+cd ~/Desktop/iot
+python3 scripts/generate_wet_mountain_forest.py
+cd ros2_ws
+colcon build --symlink-install --packages-up-to research_bringup
+source /opt/ros/jazzy/setup.bash
+source install/setup.bash
+ros2 launch research_bringup mountain_forest.launch.py
+~~~
+
+This world has a separate 120 m x 120 m procedural mountain mesh and winding muddy trail. The trail replaces its terrain collision corridor, so dry gravel, wet gravel, mud, wet rock and three puddle patches can carry distinct Bullet friction values. The launch starts the original rover and sensors, keeps the world camera, and selects the generated forest map in the dashboard. Rain and fog are rendering effects; puddles are low-friction solid contact patches. For measured-data topics, direct Gazebo launch, mesh counts and limitations, see [docs/WET_MOUNTAIN_FOREST.md](docs/WET_MOUNTAIN_FOREST.md).
+
 After starting the recorder in another terminal, drive up the first hill:
 
 ~~~

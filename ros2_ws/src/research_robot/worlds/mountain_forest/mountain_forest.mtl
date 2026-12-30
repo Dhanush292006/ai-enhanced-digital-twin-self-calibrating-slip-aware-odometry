@@ -1,0 +1,5 @@
+newmtl research_surface
+Ka 0.20 0.20 0.20
+Kd 0.55 0.55 0.55
+Ks 0.05 0.05 0.05
+Ns 20

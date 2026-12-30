@@ -1,0 +1,750 @@
+{
+  "world_size_m": 120.0,
+  "route_end_x_m": 58.0,
+  "road_half_width_m": 2.8,
+  "waypoints": [
+    {
+      "x": 0.0,
+      "y": 0.0,
+      "surface": "dry_gravel",
+      "mu": 0.75
+    },
+    {
+      "x": 0.5,
+      "y": 0.01,
+      "surface": "dry_gravel",
+      "mu": 0.75
+    },
+    {
+      "x": 1.0,
+      "y": 0.074,
+      "surface": "dry_gravel",
+      "mu": 0.75
+    },
+    {
+      "x": 1.5,
+      "y": 0.237,
+      "surface": "dry_gravel",
+      "mu": 0.75
+    },
+    {
+      "x": 2.0,
+      "y": 0.528,
+      "surface": "dry_gravel",
+      "mu": 0.75
+    },
+    {
+      "x": 2.5,
+      "y": 0.963,
+      "surface": "dry_gravel",
+      "mu": 0.75
+    },
+    {
+      "x": 3.0,
+      "y": 1.543,
+      "surface": "dry_gravel",
+      "mu": 0.75
+    },
+    {
+      "x": 3.5,
+      "y": 2.257,
+      "surface": "dry_gravel",
+      "mu": 0.75
+    },
+    {
+      "x": 4.0,
+      "y": 3.082,
+      "surface": "dry_gravel",
+      "mu": 0.75
+    },
+    {
+      "x": 4.5,
+      "y": 3.985,
+      "surface": "dry_gravel",
+      "mu": 0.75
+    },
+    {
+      "x": 5.0,
+      "y": 4.926,
+      "surface": "dry_gravel",
+      "mu": 0.75
+    },
+    {
+      "x": 5.5,
+      "y": 5.86,
+      "surface": "dry_gravel",
+      "mu": 0.75
+    },
+    {
+      "x": 6.0,
+      "y": 6.74,
+      "surface": "dry_gravel",
+      "mu": 0.75
+    },
+    {
+      "x": 6.5,
+      "y": 7.521,
+      "surface": "dry_gravel",
+      "mu": 0.75
+    },
+    {
+      "x": 7.0,
+      "y": 8.158,
+      "surface": "dry_gravel",
+      "mu": 0.75
+    },
+    {
+      "x": 7.5,
+      "y": 8.609,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 8.0,
+      "y": 8.841,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 8.5,
+      "y": 8.931,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 9.0,
+      "y": 8.983,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 9.5,
+      "y": 9.004,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 10.0,
+      "y": 9.0,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 10.5,
+      "y": 8.977,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 11.0,
+      "y": 8.94,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 11.5,
+      "y": 8.895,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 12.0,
+      "y": 8.844,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 12.5,
+      "y": 8.79,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 13.0,
+      "y": 8.735,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 13.5,
+      "y": 8.678,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 14.0,
+      "y": 8.62,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 14.5,
+      "y": 8.557,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 15.0,
+      "y": 8.487,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 15.5,
+      "y": 8.404,
+      "surface": "mud",
+      "mu": 0.25
+    },
+    {
+      "x": 16.0,
+      "y": 8.305,
+      "surface": "mud",
+      "mu": 0.25
+    },
+    {
+      "x": 16.5,
+      "y": 8.184,
+      "surface": "mud",
+      "mu": 0.25
+    },
+    {
+      "x": 17.0,
+      "y": 8.034,
+      "surface": "puddle",
+      "mu": 0.15
+    },
+    {
+      "x": 17.5,
+      "y": 7.85,
+      "surface": "puddle",
+      "mu": 0.15
+    },
+    {
+      "x": 18.0,
+      "y": 7.626,
+      "surface": "puddle",
+      "mu": 0.15
+    },
+    {
+      "x": 18.5,
+      "y": 7.357,
+      "surface": "puddle",
+      "mu": 0.15
+    },
+    {
+      "x": 19.0,
+      "y": 7.038,
+      "surface": "puddle",
+      "mu": 0.15
+    },
+    {
+      "x": 19.5,
+      "y": 6.664,
+      "surface": "puddle",
+      "mu": 0.15
+    },
+    {
+      "x": 20.0,
+      "y": 6.233,
+      "surface": "mud",
+      "mu": 0.25
+    },
+    {
+      "x": 20.5,
+      "y": 5.744,
+      "surface": "mud",
+      "mu": 0.25
+    },
+    {
+      "x": 21.0,
+      "y": 5.196,
+      "surface": "mud",
+      "mu": 0.25
+    },
+    {
+      "x": 21.5,
+      "y": 4.591,
+      "surface": "mud",
+      "mu": 0.25
+    },
+    {
+      "x": 22.0,
+      "y": 3.93,
+      "surface": "mud",
+      "mu": 0.25
+    },
+    {
+      "x": 22.5,
+      "y": 3.218,
+      "surface": "mud",
+      "mu": 0.25
+    },
+    {
+      "x": 23.0,
+      "y": 2.461,
+      "surface": "wet_rock",
+      "mu": 0.2
+    },
+    {
+      "x": 23.5,
+      "y": 1.665,
+      "surface": "wet_rock",
+      "mu": 0.2
+    },
+    {
+      "x": 24.0,
+      "y": 0.838,
+      "surface": "wet_rock",
+      "mu": 0.2
+    },
+    {
+      "x": 24.5,
+      "y": -0.011,
+      "surface": "wet_rock",
+      "mu": 0.2
+    },
+    {
+      "x": 25.0,
+      "y": -0.873,
+      "surface": "wet_rock",
+      "mu": 0.2
+    },
+    {
+      "x": 25.5,
+      "y": -1.738,
+      "surface": "wet_rock",
+      "mu": 0.2
+    },
+    {
+      "x": 26.0,
+      "y": -2.594,
+      "surface": "wet_rock",
+      "mu": 0.2
+    },
+    {
+      "x": 26.5,
+      "y": -3.433,
+      "surface": "wet_rock",
+      "mu": 0.2
+    },
+    {
+      "x": 27.0,
+      "y": -4.244,
+      "surface": "wet_rock",
+      "mu": 0.2
+    },
+    {
+      "x": 27.5,
+      "y": -5.018,
+      "surface": "wet_rock",
+      "mu": 0.2
+    },
+    {
+      "x": 28.0,
+      "y": -5.746,
+      "surface": "wet_rock",
+      "mu": 0.2
+    },
+    {
+      "x": 28.5,
+      "y": -6.421,
+      "surface": "wet_rock",
+      "mu": 0.2
+    },
+    {
+      "x": 29.0,
+      "y": -7.037,
+      "surface": "wet_rock",
+      "mu": 0.2
+    },
+    {
+      "x": 29.5,
+      "y": -7.588,
+      "surface": "wet_rock",
+      "mu": 0.2
+    },
+    {
+      "x": 30.0,
+      "y": -8.071,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 30.5,
+      "y": -8.485,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 31.0,
+      "y": -8.828,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 31.5,
+      "y": -9.102,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 32.0,
+      "y": -9.31,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 32.5,
+      "y": -9.454,
+      "surface": "puddle",
+      "mu": 0.15
+    },
+    {
+      "x": 33.0,
+      "y": -9.54,
+      "surface": "puddle",
+      "mu": 0.15
+    },
+    {
+      "x": 33.5,
+      "y": -9.573,
+      "surface": "puddle",
+      "mu": 0.15
+    },
+    {
+      "x": 34.0,
+      "y": -9.559,
+      "surface": "puddle",
+      "mu": 0.15
+    },
+    {
+      "x": 34.5,
+      "y": -9.506,
+      "surface": "puddle",
+      "mu": 0.15
+    },
+    {
+      "x": 35.0,
+      "y": -9.419,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 35.5,
+      "y": -9.306,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 36.0,
+      "y": -9.174,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 36.5,
+      "y": -9.027,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 37.0,
+      "y": -8.87,
+      "surface": "mud",
+      "mu": 0.25
+    },
+    {
+      "x": 37.5,
+      "y": -8.709,
+      "surface": "mud",
+      "mu": 0.25
+    },
+    {
+      "x": 38.0,
+      "y": -8.546,
+      "surface": "mud",
+      "mu": 0.25
+    },
+    {
+      "x": 38.5,
+      "y": -8.382,
+      "surface": "mud",
+      "mu": 0.25
+    },
+    {
+      "x": 39.0,
+      "y": -8.218,
+      "surface": "mud",
+      "mu": 0.25
+    },
+    {
+      "x": 39.5,
+      "y": -8.055,
+      "surface": "mud",
+      "mu": 0.25
+    },
+    {
+      "x": 40.0,
+      "y": -7.889,
+      "surface": "mud",
+      "mu": 0.25
+    },
+    {
+      "x": 40.5,
+      "y": -7.718,
+      "surface": "mud",
+      "mu": 0.25
+    },
+    {
+      "x": 41.0,
+      "y": -7.538,
+      "surface": "mud",
+      "mu": 0.25
+    },
+    {
+      "x": 41.5,
+      "y": -7.344,
+      "surface": "mud",
+      "mu": 0.25
+    },
+    {
+      "x": 42.0,
+      "y": -7.133,
+      "surface": "mud",
+      "mu": 0.25
+    },
+    {
+      "x": 42.5,
+      "y": -6.896,
+      "surface": "mud",
+      "mu": 0.25
+    },
+    {
+      "x": 43.0,
+      "y": -6.631,
+      "surface": "mud",
+      "mu": 0.25
+    },
+    {
+      "x": 43.5,
+      "y": -6.33,
+      "surface": "mud",
+      "mu": 0.25
+    },
+    {
+      "x": 44.0,
+      "y": -5.988,
+      "surface": "wet_rock",
+      "mu": 0.2
+    },
+    {
+      "x": 44.5,
+      "y": -5.602,
+      "surface": "wet_rock",
+      "mu": 0.2
+    },
+    {
+      "x": 45.0,
+      "y": -5.168,
+      "surface": "wet_rock",
+      "mu": 0.2
+    },
+    {
+      "x": 45.5,
+      "y": -4.683,
+      "surface": "puddle",
+      "mu": 0.15
+    },
+    {
+      "x": 46.0,
+      "y": -4.146,
+      "surface": "puddle",
+      "mu": 0.15
+    },
+    {
+      "x": 46.5,
+      "y": -3.556,
+      "surface": "puddle",
+      "mu": 0.15
+    },
+    {
+      "x": 47.0,
+      "y": -2.916,
+      "surface": "puddle",
+      "mu": 0.15
+    },
+    {
+      "x": 47.5,
+      "y": -2.227,
+      "surface": "puddle",
+      "mu": 0.15
+    },
+    {
+      "x": 48.0,
+      "y": -1.495,
+      "surface": "puddle",
+      "mu": 0.15
+    },
+    {
+      "x": 48.5,
+      "y": -0.725,
+      "surface": "puddle",
+      "mu": 0.15
+    },
+    {
+      "x": 49.0,
+      "y": 0.076,
+      "surface": "wet_rock",
+      "mu": 0.2
+    },
+    {
+      "x": 49.5,
+      "y": 0.901,
+      "surface": "wet_rock",
+      "mu": 0.2
+    },
+    {
+      "x": 50.0,
+      "y": 1.74,
+      "surface": "wet_rock",
+      "mu": 0.2
+    },
+    {
+      "x": 50.5,
+      "y": 2.584,
+      "surface": "wet_rock",
+      "mu": 0.2
+    },
+    {
+      "x": 51.0,
+      "y": 3.424,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 51.5,
+      "y": 4.248,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 52.0,
+      "y": 5.046,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 52.5,
+      "y": 5.81,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 53.0,
+      "y": 6.53,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 53.5,
+      "y": 7.197,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 54.0,
+      "y": 7.805,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 54.5,
+      "y": 8.347,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 55.0,
+      "y": 8.82,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 55.5,
+      "y": 9.219,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 56.0,
+      "y": 9.544,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 56.5,
+      "y": 9.794,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 57.0,
+      "y": 9.971,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 57.5,
+      "y": 10.078,
+      "surface": "wet_gravel",
+      "mu": 0.4
+    },
+    {
+      "x": 58.0,
+      "y": 10.119,
+      "surface": "dry_gravel",
+      "mu": 0.75
+    }
+  ],
+  "speed_breakers": [],
+  "puddles": [
+    {
+      "x": 18.2,
+      "y": 7.524,
+      "length_m": 3.1
+    },
+    {
+      "x": 33.4,
+      "y": -9.57,
+      "length_m": 2.6
+    },
+    {
+      "x": 47.2,
+      "y": -2.646,
+      "length_m": 3.5
+    }
+  ],
+  "friction_coefficients": {
+    "dry_gravel": 0.75,
+    "wet_gravel": 0.4,
+    "mud": 0.25,
+    "wet_rock": 0.2,
+    "puddle": 0.15
+  },
+  "spawn": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "yaw_rad": 0.0
+  },
+  "topics": [
+    "/model/research_rover/odometry",
+    "/odom/encoder",
+    "/odom/ekf",
+    "/odom/digital_twin",
+    "/imu/data",
+    "/scan",
+    "/joint_states",
+    "/clock"
+  ]
+}
